@@ -2,4 +2,4 @@
 
 ### Steps
 
-- Run empty_database_migration_from_1_to_last_test from Android Studio
+- Run `empty_database_migration_from_1_to_last_test` from Android Studio
