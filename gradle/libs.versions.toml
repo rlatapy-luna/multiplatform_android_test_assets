@@ -1,0 +1,27 @@
+[versions]
+agp = "8.13.2"
+androidxRoom = "2.8.4"
+ksp = "2.3.4"
+kotlin = "2.3.0"
+androidxSqlite = "2.6.2"
+kotlinxCoroutines = "1.10.2"
+androidxTestRunner = "1.7.0"
+robolectric = "4.16"
+
+[libraries]
+androidxRoomCompiler = { group = "androidx.room", name = "room-compiler", version.ref = "androidxRoom" }
+androidxRoomRuntime = { group = "androidx.room", name = "room-runtime", version.ref = "androidxRoom" }
+room-testing-android = { group = "androidx.room", name = "room-testing-android", version.ref = "androidxRoom" }
+roomTesting = { group = "androidx.room", name = "room-testing", version.ref = "androidxRoom" }
+androidxSqliteBundled = { group = "androidx.sqlite", name = "sqlite-bundled", version.ref = "androidxSqlite" }
+kotlinTest = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+kotlinxCoroutineTest = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test" }
+kotlinxCoroutineBom = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-bom", version.ref = "kotlinxCoroutines" }
+androidxTestRunner = { group = "androidx.test", name = "runner", version.ref = "androidxTestRunner" }
+robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
+
+[plugins]
+androidxRoom = { id = "androidx.room", version.ref = "androidxRoom" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+androidKotlinMultiplatformLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
